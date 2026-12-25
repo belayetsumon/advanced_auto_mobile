@@ -1,4 +1,4 @@
-export const business = { name: 'Advanced Automobile', tagline: 'A Computerized Car Diagnostic Centre & Trouble Solution Point', bookingUrl: '', phone: '', email: '', mapUrl: '', address: 'Mohammadpur, Dhaka — full address pending verification' };
+export const business = { name: 'Advanced Automobile', tagline: 'A Computerized Car Diagnostic Centre & Trouble Solution Point', bookingUrl: '', corporateEmail: '', logoUrl: '', heroImageUrl: '', phone: '', email: '', mapUrl: '', address: 'Mohammadpur, Dhaka — full address pending verification' };
 export const services = [
 ['diagnostics','Computerized Diagnostics',['Complete computerized engine analysis','Diagnostic reports and engine tune-up','Engine scanning','ABS diagnostics','SRS diagnostics','Powertrain scanning','Sensor condition reporting']],
 ['engine','Engine Repair & Maintenance',['Valve and tappet adjustment','Common rail maintenance','Ignition timing adjustment','Engine overhauling','General mechanical work']],
@@ -12,3 +12,7 @@ export const services = [
 ['inspection','Pre-Purchase Inspection',['Pre-purchase inspection']]
 ].map(([slug,title,items])=>({slug:slug as string,title:title as string,items:items as string[]}));
 export const faqs = [{q:'How do I request an appointment?',a:'Use the appointment link when it becomes available. A request is not a confirmed booking.'},{q:'What services are listed?',a:'Explore our service catalogue for diagnostics, maintenance and repair categories.'},{q:'Can I request corporate vehicle services?',a:'Corporate inquiry contact details will be provided after verification.'}];
+
+export const galleryImages = ['Workshop','Diagnostic equipment','Vehicle servicing'].map(title=>({title,src:'',alt:title}));
+export const corporateClients: {name:string;logoUrl:string}[] = [];
+export const corporateTopics = ['Vehicle diagnostics','Scheduled maintenance inquiries','Mechanical repair inquiries'];
