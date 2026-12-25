@@ -104,7 +104,7 @@ If starting from an empty project, a suitable stack is:
 
 - React with Vite (no Next.js)
 - TypeScript
-- Tailwind CSS
+- Bootstrap 5.3
 - Lucide icons
 - Framer Motion only where motion materially improves the experience
 
@@ -223,3 +223,6 @@ Unless explicitly requested, do not implement:
 - Server-side customer data storage
 
 The expected result is a polished, responsive, static corporate website with Google Forms as the appointment inquiry destination.
+
+## CSS framework policy
+Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the official red, black and purple design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
