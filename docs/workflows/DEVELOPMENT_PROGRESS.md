@@ -4,23 +4,23 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: AAM-02 — Frontend and Codespaces initialization (pending execution).
+Active execution cursor: AAM-08/09 — complete corporate and configurable imagery implementation.
 
 | Phase | Status |
 |---|---|
 | AAM-01 | ACCEPTED (documentation gate) |
-| AAM-02 | IN_PROGRESS |
-| AAM-03 | PENDING |
-| AAM-04 | PENDING |
-| AAM-05 | PENDING |
-| AAM-06 | PENDING |
-| AAM-07 | PENDING |
-| AAM-08 | PENDING |
-| AAM-09 | PENDING |
-| AAM-10 | PENDING |
-| AAM-11 | PENDING |
+| AAM-02 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-03 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-04 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-05 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-06 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-07 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-08 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-09 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-10 | SOURCE IMPLEMENTED / VERIFICATION PENDING |
+| AAM-11 | PARTIAL IMPLEMENTATION |
 | AAM-12 | PENDING |
-| AAM-13 | PENDING |
+| AAM-13 | PARTIAL IMPLEMENTATION |
 | AAM-14 | PENDING |
 
 ## Evidence
@@ -43,3 +43,6 @@ Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scope
 
 ## AAM-02 implementation evidence — 2026-12-26
 Scaffold committed: package.json, TypeScript/Vite/ESLint config, React entry, official CSS tokens, Bootstrap/Lucide/Router declarations, devcontainer port 3000. README updated. Node 22 Codespaces selected. No dependency installation or lockfile generation verified; no lint, typecheck, build or live preview yet. P0-02 remains active until runtime evidence. Next: generate lockfile and validate in Codespaces or CI. Demo content authorized; production approval still required.
+
+## Implementation-first update — 2026-12-26
+Owner authorizes deferring formal verification until implementation is complete. Acceptance checkboxes remain unchanged. AAM-02 scaffold, AAM-03 styling, AAM-04 shared components, AAM-05 home, AAM-06 company, AAM-07 service catalogue/detail routes, AAM-08 gallery placeholders, AAM-09 contact/FAQ/configurable booking and AAM-10 draft legal pages have source implementation, not runtime acceptance. AAM-11 partial metadata and preview robots; AAM-13 partial hosting fallback and preparation. CSS commit bc473c3, metadata 3e5813d, hosting preparation 5a25f6c. Current implementation cursor: complete corporate section and configurable imagery, then sitemap generation and lockfile. Missing verified business details deferred until release. No lint/typecheck/build/preview run. Accepted count remains 1/43.
