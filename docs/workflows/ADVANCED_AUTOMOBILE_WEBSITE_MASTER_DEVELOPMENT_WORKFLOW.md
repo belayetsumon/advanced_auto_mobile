@@ -4,7 +4,7 @@ Updated: 2026-12-25
 Authority: [AGENTS.md](../../AGENTS.md) and [website content](../../automobile-website-content.md). AGENTS.md takes precedence.
 
 ## Architecture
-React with Vite (no Next.js), TypeScript, Tailwind CSS and Lucide icons. Reusable components, centralized content/configuration, responsive layouts. No backend, database, authentication, custom booking or payments. Google Forms is the configurable appointment inquiry destination. Preserve the exact AGENTS.md palette and use licensed imagery and verified business content only.
+React with Vite (no Next.js), TypeScript, Bootstrap 5.3 and Lucide icons. Reusable components, centralized content/configuration, responsive layouts. No backend, database, authentication, custom booking or payments. Google Forms is the configurable appointment inquiry destination. Preserve the exact AGENTS.md palette and use licensed imagery and verified business content only.
 
 ## Execution sequence
 | ID | Phase | Acceptance evidence |
@@ -63,3 +63,6 @@ Performance targets (not guarantees): Lighthouse performance 90+, accessibility/
 
 ## Agent execution policy
 Maintain one active phase and execution cursor. Record evidence, commands, results, blockers and next action in DEVELOPMENT_PROGRESS.md. Resolve dependencies independently where authorized. Do not fabricate facts or claim completion without evidence. Continue until acceptance or a genuine blocker. Missing Google Form, verified business content, licensed assets, domain or owner approvals must be recorded, not guessed.
+
+## CSS framework policy
+Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the official red, black and purple design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
