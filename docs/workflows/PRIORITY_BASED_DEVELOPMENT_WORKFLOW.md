@@ -72,8 +72,11 @@ Master mapping: AAM-13–14
 - [ ] P5-05 — Final acceptance
 
 ## Execution rules
-One active cursor, currently P0-02. Complete each priority gate before the next; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
+One active implementation cursor, currently P2-06. Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
 
 Initial baseline: 0/43 implementation tasks accepted; documentation exists, implementation and preview pending.
 
 Current progress: 1/43 tasks accepted (documentation review only); see AAM-01 audit. Runtime and owner verification pending.
+
+## Implementation-first update — 2026-12-26
+Owner authorizes deferring formal verification until implementation is complete. Acceptance checkboxes remain unchanged. AAM-02 scaffold, AAM-03 styling, AAM-04 shared components, AAM-05 home, AAM-06 company, AAM-07 service catalogue/detail routes, AAM-08 gallery placeholders, AAM-09 contact/FAQ/configurable booking and AAM-10 draft legal pages have source implementation, not runtime acceptance. AAM-11 partial metadata and preview robots; AAM-13 partial hosting fallback and preparation. CSS commit bc473c3, metadata 3e5813d, hosting preparation 5a25f6c. Current implementation cursor: complete corporate section and configurable imagery, then sitemap generation and lockfile. Missing verified business details deferred until release. No lint/typecheck/build/preview run. Accepted count remains 1/43.
