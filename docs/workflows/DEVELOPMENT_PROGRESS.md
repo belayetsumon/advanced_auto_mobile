@@ -55,3 +55,6 @@ P4-03 source implemented: centralized metadata for 19 routes, static route HTML 
 
 ## Lockfile preparation — 2026-12-26
 Local Node 22.16.0/npm 10.9.2 available; npm ping failed EAI_AGAIN resolving registry.npmjs.org. Added feature-only GitHub Actions lockfile artifact workflow (55531d5), read-only permissions, no deployment. Push workflow query returned no runs yet. Lockfile not generated or committed. Cursor remains P0-02: retrieve genuine lockfile from runner or Codespaces, then consolidated QA. Accepted count unchanged 1/43.
+
+## Lockfile runner result
+Run 51832071194 succeeded; artifact 17866272015 downloaded and contains package-lock.json (116580 bytes). Workflow updated (2ca8aa43) to commit generated lockfile on feature/website only, with contents write permission. Repository lockfile commit not yet confirmed. Next: verify lockfile commit and begin QA. Accepted count unchanged.
