@@ -107,3 +107,6 @@ Added HTTPS destination validation, Google Forms host/path checks, phone/email l
 
 ## Local verification handoff
 Repository package-lock.json still absent (404); no Codespaces execution connector available. CI skipped per owner. Added LOCAL_VERIFICATION.md with reproducible setup, lint/typecheck/build, private port 3000 and manual checks. P4-08/P4-09 remain blocked on runtime access; owner preview and acceptance pending. No test passes claimed.
+
+## Owner-approved enterprise light redesign
+Source commits 4191ee6 (global red/white/black and Roboto), 2b14321 (sticky header, service disclosure mega menu, footer), b4d501e (hero, entry sections, breadcrumbs, CTA). Owner removed purple. Native local VS Code workflow, CI skipped. Next: local runtime and responsive/keyboard verification; no acceptance claimed. Photography and business details remain placeholders.
