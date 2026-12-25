@@ -110,3 +110,6 @@ Repository package-lock.json still absent (404); no Codespaces execution connect
 
 ## Owner-approved enterprise light redesign
 Source commits 4191ee6 (global red/white/black and Roboto), 2b14321 (sticky header, service disclosure mega menu, footer), b4d501e (hero, entry sections, breadcrumbs, CTA). Owner removed purple. Native local VS Code workflow, CI skipped. Next: local runtime and responsive/keyboard verification; no acceptance claimed. Photography and business details remain placeholders.
+
+## Owner-approved three-slide homepage hero
+Full-width near-viewport-height hero replaces single-image split layout. Three service themes, manual arrows/dots, keyboard and swipe controls, reduced-motion support, responsive background image configuration and demo fallback. No autoplay by default. Licensed local stock photography and responsive image optimization pending; no actual facility claims. Source commits 2a50c3b, 4d256b1, 8e0e57a, bf0ba5c. Runtime verification pending; CI skipped, accepted count 1/43. Next: licensed assets and local preview.
