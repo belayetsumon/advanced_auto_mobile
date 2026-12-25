@@ -1,13 +1,13 @@
 # Priority-Based Development Workflow
 
-Updated: 2026-12-25
+Updated: 2026-12-26
 
 Companion to [master workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md). AGENTS.md remains authoritative. Priority IDs are execution views of existing requirements, not duplicate requirements. React + Vite + TypeScript + Bootstrap 5.3; no Next.js or Tailwind. Dark purple proposed tokens require approval.
 
 ## P0 — Foundation
 Master mapping: AAM-01–02
 
-- [ ] P0-01 — Review AGENTS.md and content
+- [x] P0-01 — Review AGENTS.md and content
 - [ ] P0-02 — Initialize React Vite TypeScript
 - [ ] P0-03 — Install Bootstrap 5.3 and Lucide
 - [ ] P0-04 — Configure React Router
@@ -72,6 +72,8 @@ Master mapping: AAM-13–14
 - [ ] P5-05 — Final acceptance
 
 ## Execution rules
-One active cursor, starting P0-01. Complete each priority gate before the next; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
+One active cursor, currently P0-02. Complete each priority gate before the next; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
 
 Initial baseline: 0/43 implementation tasks accepted; documentation exists, implementation and preview pending.
+
+Current progress: 1/43 tasks accepted (documentation review only); see AAM-01 audit. Runtime and owner verification pending.
