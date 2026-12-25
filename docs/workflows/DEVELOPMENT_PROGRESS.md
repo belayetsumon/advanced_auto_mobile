@@ -58,3 +58,6 @@ Local Node 22.16.0/npm 10.9.2 available; npm ping failed EAI_AGAIN resolving reg
 
 ## Lockfile runner result
 Run 51832071194 succeeded; artifact 17866272015 downloaded and contains package-lock.json (116580 bytes). Workflow updated (2ca8aa43) to commit generated lockfile on feature/website only, with contents write permission. Repository lockfile commit not yet confirmed. Next: verify lockfile commit and begin QA. Accepted count unchanged.
+
+## QA preparation
+Feature branch quality workflow committed (5383d80): Node 22, npm ci when lockfile exists (npm install fallback for preliminary checks only), lint, typecheck, build, dist artifact. Lockfile run 51832279023 in progress; repository lockfile absent at check. No QA results or acceptance yet. Next: inspect workflow results, fix failures, confirm reproducible npm ci and private preview.
