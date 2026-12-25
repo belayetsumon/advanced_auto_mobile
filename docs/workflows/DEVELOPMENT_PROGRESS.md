@@ -4,7 +4,7 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: AAM-11 — SEO and sitemap generation.
+Active execution cursor: AAM-02 — dependency lockfile preparation.
 
 | Phase | Status |
 |---|---|
@@ -49,3 +49,6 @@ Owner authorizes deferring formal verification until implementation is complete.
 
 ## Corporate and imagery implementation — 2026-12-26
 P2-06 and P3-05 source implemented: corporate section on home/services, contact anchor and configurable corporate email. P2-05/P2-08 placeholders and configurable client/logo/gallery/hero fields implemented; actual verified assets pending. Commits a6a14a3, 86dae5a, c91fb69. No runtime checks performed per owner instruction. Next implementation cursor P4-03: configurable sitemap and production metadata, then dependency lockfile. Accepted count unchanged (1/43).
+
+## SEO implementation — 2026-12-26
+P4-03 source implemented: centralized metadata for 19 routes, static route HTML metadata generation, navigation metadata, configurable HTTPS origin, canonical and OG URLs, robots and conditional sitemap generation. Preview defaults to noindex; production indexing requires explicit configuration and approval. Commits 8648b2b, ee6e5dd, bc924cb. Build plugin and generated files not verified yet. Next: dependency lockfile preparation, then formal QA. Accepted count remains 1/43.
