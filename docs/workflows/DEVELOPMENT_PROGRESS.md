@@ -4,7 +4,7 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: AAM-02 — dependency lockfile preparation.
+Active execution cursor: P4-04 — image and performance optimization.
 
 | Phase | Status |
 |---|---|
@@ -61,3 +61,6 @@ Run 51832071194 succeeded; artifact 17866272015 downloaded and contains package-
 
 ## QA preparation
 Feature branch quality workflow committed (5383d80): Node 22, npm ci when lockfile exists (npm install fallback for preliminary checks only), lint, typecheck, build, dist artifact. Lockfile run 51832279023 in progress; repository lockfile absent at check. No QA results or acceptance yet. Next: inspect workflow results, fix failures, confirm reproducible npm ci and private preview.
+
+## Owner instruction — skip CI
+Automatic CI triggers disabled; workflows retained for optional manual use. CI is not a development gate. Existing runs may finish; no new CI runs requested. Lockfile and local/Codespaces verification remain pending unless independently confirmed. Continue P4-04 source optimization, then remaining implementation and private preview. Acceptance unchanged.
