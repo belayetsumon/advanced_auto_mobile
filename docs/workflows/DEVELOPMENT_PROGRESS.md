@@ -4,7 +4,7 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: AAM-08/09 — complete corporate and configurable imagery implementation.
+Active execution cursor: AAM-11 — SEO and sitemap generation.
 
 | Phase | Status |
 |---|---|
@@ -46,3 +46,6 @@ Scaffold committed: package.json, TypeScript/Vite/ESLint config, React entry, of
 
 ## Implementation-first update — 2026-12-26
 Owner authorizes deferring formal verification until implementation is complete. Acceptance checkboxes remain unchanged. AAM-02 scaffold, AAM-03 styling, AAM-04 shared components, AAM-05 home, AAM-06 company, AAM-07 service catalogue/detail routes, AAM-08 gallery placeholders, AAM-09 contact/FAQ/configurable booking and AAM-10 draft legal pages have source implementation, not runtime acceptance. AAM-11 partial metadata and preview robots; AAM-13 partial hosting fallback and preparation. CSS commit bc473c3, metadata 3e5813d, hosting preparation 5a25f6c. Current implementation cursor: complete corporate section and configurable imagery, then sitemap generation and lockfile. Missing verified business details deferred until release. No lint/typecheck/build/preview run. Accepted count remains 1/43.
+
+## Corporate and imagery implementation — 2026-12-26
+P2-06 and P3-05 source implemented: corporate section on home/services, contact anchor and configurable corporate email. P2-05/P2-08 placeholders and configurable client/logo/gallery/hero fields implemented; actual verified assets pending. Commits a6a14a3, 86dae5a, c91fb69. No runtime checks performed per owner instruction. Next implementation cursor P4-03: configurable sitemap and production metadata, then dependency lockfile. Accepted count unchanged (1/43).
