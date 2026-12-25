@@ -73,3 +73,6 @@ Added Escape dismissal and focus return for mobile menu, route and anchor focus 
 
 ## P4-07 source review
 Added HTTPS destination validation, Google Forms host/path checks, phone/email link validation and unavailable fallbacks, improved 404 recovery, case-insensitive metadata matching. Commits fa15b61, 000ea7d, 9055fa5, eb272e4. Actual external destinations and browser interactions unverified. Next P4-08/P4-09 local or Codespaces technical verification; CI skipped. Acceptance unchanged.
+
+## Local verification handoff
+Repository package-lock.json still absent (404); no Codespaces execution connector available. CI skipped per owner. Added LOCAL_VERIFICATION.md with reproducible setup, lint/typecheck/build, private port 3000 and manual checks. P4-08/P4-09 remain blocked on runtime access; owner preview and acceptance pending. No test passes claimed.
