@@ -1,0 +1,14 @@
+{
+  "name": "Advanced Automobile",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Website preview",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "if [ -f package-lock.json ]; then npm ci; else npm install; fi"
+}
