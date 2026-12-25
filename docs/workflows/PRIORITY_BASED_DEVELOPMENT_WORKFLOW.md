@@ -72,7 +72,7 @@ Master mapping: AAM-13–14
 - [ ] P5-05 — Final acceptance
 
 ## Execution rules
-One active implementation cursor, currently P4-07 (links, routes and interactions source review). Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
+One active implementation cursor, currently P4-08/P4-09 (local or Codespaces technical verification). Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
 
 Initial baseline: 0/43 implementation tasks accepted; documentation exists, implementation and preview pending.
 
@@ -101,3 +101,6 @@ Reusable ResponsiveImage with srcSet/sizes, reserved aspect ratio, lazy gallery/
 
 ## P4-05/P4-06 source improvements
 Added Escape dismissal and focus return for mobile menu, route and anchor focus management, decorative icon hiding, improved navigation contrast and touch targets, narrow mobile layout adjustments. Commits 048d84d, 352001c, 596e3c9. Browser viewport, keyboard and WCAG checks remain pending; no acceptance claimed. CI skipped. Next P4-07 source review.
+
+## P4-07 source review
+Added HTTPS destination validation, Google Forms host/path checks, phone/email link validation and unavailable fallbacks, improved 404 recovery, case-insensitive metadata matching. Commits fa15b61, 000ea7d, 9055fa5, eb272e4. Actual external destinations and browser interactions unverified. Next P4-08/P4-09 local or Codespaces technical verification; CI skipped. Acceptance unchanged.
