@@ -12,4 +12,4 @@ export const pages = [
 ...services.map(s=>({path:'/services/'+s.slug,title:s.title,description:s.items.join(', ')+'.'}))
 ];
 export function siteOrigin(value:string|undefined){if(!value)return '';try{const url=new URL(value);return url.protocol==='https:' && url.pathname==='/' && !url.search && !url.hash && !url.username && !url.password?url.origin:''}catch{return ''}}
-export function pageMetadata(path:string){const page=pages.find(p=>p.path===path);return {title:page?page.title+' | '+business.name:'Page not found | '+business.name,description:page?.description??'The requested page could not be found.',known:!!page}}
+export function pageMetadata(path:string){const page=pages.find(p=>p.path.toLowerCase()===path.toLowerCase());return {title:page?page.title+' | '+business.name:'Page not found | '+business.name,description:page?.description??'The requested page could not be found.',known:!!page}}
