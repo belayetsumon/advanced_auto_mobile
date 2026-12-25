@@ -72,7 +72,7 @@ Master mapping: AAM-13–14
 - [ ] P5-05 — Final acceptance
 
 ## Execution rules
-One active implementation cursor, currently P4-04 (image and performance optimization). Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
+One active implementation cursor, currently P4-05/P4-06 (responsive and accessibility source review). Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
 
 Initial baseline: 0/43 implementation tasks accepted; documentation exists, implementation and preview pending.
 
@@ -95,3 +95,6 @@ Feature branch quality workflow committed (5383d80): Node 22, npm ci when lockfi
 
 ## Owner instruction — skip CI
 Automatic CI triggers disabled; workflows retained for optional manual use. CI is not a development gate. Existing runs may finish; no new CI runs requested. Lockfile and local/Codespaces verification remain pending unless independently confirmed. Continue P4-04 source optimization, then remaining implementation and private preview. Acceptance unchanged.
+
+## P4-04 source optimization
+Reusable ResponsiveImage with srcSet/sizes, reserved aspect ratio, lazy gallery/client images, eager high-priority hero, async decoding and broken-image fallback. Integrated configurable image variants and narrow viewport safeguards. Commits 55d9943, c37acbd, 275d07e, 43cd6de, e4cd9c1. No new dependencies or remote font downloads. Actual image compression, bundle measurements and Lighthouse checks pending real assets and local preview. CI skipped per owner. Next P4-05/P4-06 source review; runtime acceptance remains pending.
