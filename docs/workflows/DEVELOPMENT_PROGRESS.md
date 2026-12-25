@@ -4,7 +4,7 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: P4-07 — links, routes and interactions source review.
+Active execution cursor: P4-08/P4-09 — local or Codespaces technical verification.
 
 | Phase | Status |
 |---|---|
@@ -70,3 +70,6 @@ Reusable ResponsiveImage with srcSet/sizes, reserved aspect ratio, lazy gallery/
 
 ## P4-05/P4-06 source improvements
 Added Escape dismissal and focus return for mobile menu, route and anchor focus management, decorative icon hiding, improved navigation contrast and touch targets, narrow mobile layout adjustments. Commits 048d84d, 352001c, 596e3c9. Browser viewport, keyboard and WCAG checks remain pending; no acceptance claimed. CI skipped. Next P4-07 source review.
+
+## P4-07 source review
+Added HTTPS destination validation, Google Forms host/path checks, phone/email link validation and unavailable fallbacks, improved 404 recovery, case-insensitive metadata matching. Commits fa15b61, 000ea7d, 9055fa5, eb272e4. Actual external destinations and browser interactions unverified. Next P4-08/P4-09 local or Codespaces technical verification; CI skipped. Acceptance unchanged.
