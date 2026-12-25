@@ -4,7 +4,7 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: P4-04 — image and performance optimization.
+Active execution cursor: P4-05/P4-06 — responsive and accessibility source review.
 
 | Phase | Status |
 |---|---|
@@ -64,3 +64,6 @@ Feature branch quality workflow committed (5383d80): Node 22, npm ci when lockfi
 
 ## Owner instruction — skip CI
 Automatic CI triggers disabled; workflows retained for optional manual use. CI is not a development gate. Existing runs may finish; no new CI runs requested. Lockfile and local/Codespaces verification remain pending unless independently confirmed. Continue P4-04 source optimization, then remaining implementation and private preview. Acceptance unchanged.
+
+## P4-04 source optimization
+Reusable ResponsiveImage with srcSet/sizes, reserved aspect ratio, lazy gallery/client images, eager high-priority hero, async decoding and broken-image fallback. Integrated configurable image variants and narrow viewport safeguards. Commits 55d9943, c37acbd, 275d07e, 43cd6de, e4cd9c1. No new dependencies or remote font downloads. Actual image compression, bundle measurements and Lighthouse checks pending real assets and local preview. CI skipped per owner. Next P4-05/P4-06 source review; runtime acceptance remains pending.
