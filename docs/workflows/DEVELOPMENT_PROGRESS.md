@@ -34,3 +34,6 @@ Complete AAM-01 content audit and missing-content register, then initialize fron
 
 ## Tracking policy
 Record each phase's evidence, commands, results, blockers and next action. Mark accepted only after verification. Do not infer acceptance from source changes.
+
+## Architecture decision — 2026-12-25
+Owner selected pure React with Vite instead of Next.js. Retain TypeScript, Tailwind CSS and Lucide; use React Router and static dist/ deployment. AAM-02 must configure Codespaces port 3000 and hosting deep-link fallback. No implementation or verification yet.
