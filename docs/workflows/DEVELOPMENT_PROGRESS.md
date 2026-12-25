@@ -40,3 +40,6 @@ Owner selected pure React with Vite instead of Next.js. Retain TypeScript, Boots
 
 ## CSS framework policy
 Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the official red, black and purple design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
+
+## AAM-02 implementation evidence — 2026-12-26
+Scaffold committed: package.json, TypeScript/Vite/ESLint config, React entry, official CSS tokens, Bootstrap/Lucide/Router declarations, devcontainer port 3000. README updated. Node 22 Codespaces selected. No dependency installation or lockfile generation verified; no lint, typecheck, build or live preview yet. P0-02 remains active until runtime evidence. Next: generate lockfile and validate in Codespaces or CI. Demo content authorized; production approval still required.
