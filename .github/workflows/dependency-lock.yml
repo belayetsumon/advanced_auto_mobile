@@ -1,8 +1,5 @@
 name: Dependency lockfile
 on:
-  push:
-    branches: [feature/website]
-    paths: ['package.json', '.github/workflows/dependency-lock.yml']
   workflow_dispatch:
 permissions:
   contents: write
