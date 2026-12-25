@@ -4,7 +4,7 @@ Updated: 2026-12-25
 Authority: [AGENTS.md](../../AGENTS.md) and [website content](../../automobile-website-content.md). AGENTS.md takes precedence.
 
 ## Architecture
-Next.js static export, TypeScript, Tailwind CSS and Lucide icons. Reusable components, centralized content/configuration, responsive layouts. No backend, database, authentication, custom booking or payments. Google Forms is the configurable appointment inquiry destination. Preserve the exact AGENTS.md palette and use licensed imagery and verified business content only.
+React with Vite (no Next.js), TypeScript, Tailwind CSS and Lucide icons. Reusable components, centralized content/configuration, responsive layouts. No backend, database, authentication, custom booking or payments. Google Forms is the configurable appointment inquiry destination. Preserve the exact AGENTS.md palette and use licensed imagery and verified business content only.
 
 ## Execution sequence
 | ID | Phase | Acceptance evidence |
@@ -15,29 +15,29 @@ Next.js static export, TypeScript, Tailwind CSS and Lucide icons. Reusable compo
 | AAM-04 | Shared components | Header, navigation, footer, CTA, accessible components |
 | AAM-05 | Home | Hero, services, about, process, gallery, FAQ, CTA; verified statistics/reviews only |
 | AAM-06 | Company pages | About and Why Choose Us |
-| AAM-07 | Services | Catalogue and statically generated detail routes |
+| AAM-07 | Services | Catalogue and React Router service detail routes |
 | AAM-08 | Gallery | Licensed images; actual completed work only when verified |
 | AAM-09 | Engagement | Contact, FAQ, configurable Google Forms link |
 | AAM-10 | Legal | Privacy and Terms, owner review |
 | AAM-11 | SEO | Titles, descriptions, Open Graph, sitemap, robots, verified canonical URLs |
 | AAM-12 | QA | Responsive, accessibility, navigation, performance, lint, type-check, build |
-| AAM-13 | Deployment | Static export, hosting, domain, HTTPS, smoke checks |
+| AAM-13 | Deployment | Vite static build, hosting, domain, HTTPS, smoke checks |
 | AAM-14 | Acceptance | Owner approval and release evidence |
 
 ## Codespaces preview (mandatory before release)
-During AAM-02 add .devcontainer/devcontainer.json using a supported Node.js LTS environment compatible with the selected Next.js version. Configure port 3000 forwarding, private visibility by default, and npm ci after the lockfile exists. Document setup in README. Do not store secrets in Git.
+During AAM-02 add .devcontainer/devcontainer.json using a supported Node.js LTS environment compatible with the selected Vite version. Configure port 3000 forwarding, private visibility by default, and npm ci after the lockfile exists. Document setup in README. Do not store secrets in Git.
 
 1. Open GitHub repository > Code > Codespaces > Create codespace on the development branch.
 2. Run npm ci (or npm install for initial lockfile creation).
-3. Run `npm run dev -- --hostname 0.0.0.0`.
+3. Run `npm run dev -- --host 0.0.0.0 --port 3000`.
 4. Open Ports > 3000 > Open in Browser. Keep the port private unless the owner explicitly authorizes sharing.
 5. Review all pages and interactions in the live preview; hot reload supports iterative fixes.
 6. Record owner design feedback and resolve defects before release.
-7. Run npm run lint, npm run typecheck, npm run build (define scripts during initialization). Verify the static output and preview it using a static server before production deployment.
+7. Run npm run lint, npm run typecheck, npm run build (define scripts during initialization). Verify the dist/ output and preview it using npm run preview -- --host 0.0.0.0 --port 3000 before production deployment.
 8. Stop the Codespace when not needed to limit usage.
 
 ## Structure
-app/ (routes and layouts), components/ (shared UI and sections), config/ (site and booking URL), content/ (company, services, gallery, FAQ), public/ (licensed assets), docs/ (requirements, workflows, verification, deployment), .devcontainer/ (preview configuration). Use static generation for service slugs.
+src/ (React entry point, routes and layouts), components/ (shared UI and sections), config/ (site and booking URL), content/ (company, services, gallery, FAQ), public/ (licensed assets), docs/ (requirements, workflows, verification, deployment), .devcontainer/ (preview configuration). Use React Router for service slugs; configure hosting SPA fallback for deep links. Vite outputs dist/. For SEO, evaluate build-time pre-rendering of public routes; verify route-specific metadata in rendered HTML.
 
 ## Appointment inquiry
 Visitor > services > appointment CTA > configured Google Form > submission > company review > company confirmation. Never imply submission is confirmation. If the form URL is missing, display a clear unavailable state; do not invent a URL or collect data locally.
