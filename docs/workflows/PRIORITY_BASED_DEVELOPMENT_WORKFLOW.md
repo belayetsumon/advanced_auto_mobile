@@ -72,7 +72,7 @@ Master mapping: AAM-13–14
 - [ ] P5-05 — Final acceptance
 
 ## Execution rules
-One active implementation cursor, currently P4-03. Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
+One active implementation cursor, currently P0-02 (lockfile preparation). Owner authorizes deferring formal acceptance gates until implementation is complete; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
 
 Initial baseline: 0/43 implementation tasks accepted; documentation exists, implementation and preview pending.
 
@@ -83,3 +83,6 @@ Owner authorizes deferring formal verification until implementation is complete.
 
 ## Corporate and imagery implementation — 2026-12-26
 P2-06 and P3-05 source implemented: corporate section on home/services, contact anchor and configurable corporate email. P2-05/P2-08 placeholders and configurable client/logo/gallery/hero fields implemented; actual verified assets pending. Commits a6a14a3, 86dae5a, c91fb69. No runtime checks performed per owner instruction. Next implementation cursor P4-03: configurable sitemap and production metadata, then dependency lockfile. Accepted count unchanged (1/43).
+
+## SEO implementation — 2026-12-26
+P4-03 source implemented: centralized metadata for 19 routes, static route HTML metadata generation, navigation metadata, configurable HTTPS origin, canonical and OG URLs, robots and conditional sitemap generation. Preview defaults to noindex; production indexing requires explicit configuration and approval. Commits 8648b2b, ee6e5dd, bc924cb. Build plugin and generated files not verified yet. Next: dependency lockfile preparation, then formal QA. Accepted count remains 1/43.
