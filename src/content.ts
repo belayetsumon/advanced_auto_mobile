@@ -16,3 +16,10 @@ export const faqs = [{q:'How do I request an appointment?',a:'Use the appointmen
 export const galleryImages = ['Workshop','Diagnostic equipment','Vehicle servicing'].map(title=>({title,src:'',srcSet:'',alt:title}));
 export const corporateClients: {name:string;logoUrl:string}[] = [];
 export const corporateTopics = ['Vehicle diagnostics','Scheduled maintenance inquiries','Mechanical repair inquiries'];
+
+// Add only licensed local stock assets; illustrative photography must not imply actual facilities.
+export const heroSlides = [
+{eyebrow:'Advanced automotive technology',heading:'Precision diagnostics.',highlight:'Confident driving.',description:'Computerized vehicle diagnostics and automotive service solutions.',link:'/services/diagnostics',image:business.heroImageUrl,srcSet:business.heroImageSrcSet},
+{eyebrow:'Automotive service & maintenance',heading:'Professional care.',highlight:'Every journey.',description:'Explore our vehicle maintenance and mechanical repair services.',link:'/services/engine',image:'',srcSet:''},
+{eyebrow:'Hybrid vehicle services',heading:'Modern technology.',highlight:'Smarter vehicle care.',description:'Discover our hybrid vehicle maintenance services.',link:'/services/hybrid',image:'',srcSet:''}
+];
