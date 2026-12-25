@@ -9,7 +9,7 @@ Build a premium, mostly static website for an automobile service company.
 - **Booking:** Use Google Forms through a link or responsive embed
 - **Backend:** Not required
 - **Design direction:** Premium, modern, bold, professional, automotive-focused
-- **Primary palette:** Red, black, and purple
+- **Primary palette:** White, red and black
 - **Responsive targets:** Mobile, tablet, laptop, and desktop
 
 ## Core Principles
@@ -30,26 +30,26 @@ Use these colors as the starting design tokens:
 
 | Token | Hex | Intended use |
 |---|---|---|
-| `--color-black` | `#090909` | Main dark backgrounds |
-| `--color-charcoal` | `#171717` | Cards and elevated dark sections |
+| `--color-black` | `#090909` | Headings and footer |
+| `--color-charcoal` | `#171717` | Dark footer surfaces |
 | `--color-red` | `#E50925` | Primary actions and important highlights |
-| `--color-purple` | `#7026C9` | Secondary accents |
-| `--color-purple-bright` | `#9B5CFF` | Gradients and subtle highlights |
-| `--color-white` | `#FFFFFF` | Primary text and light surfaces |
-| `--color-gray` | `#B8B8B8` | Secondary text |
+| `--color-deep-red` | `#C90020` | CTA backgrounds |
+| `--color-soft-red` | `#FFF1F2` | Subtle highlights |
+| `--color-white` | `#FFFFFF` | Main background |
+| `--color-gray` | `#52525B` | Secondary text |
 | `--color-light` | `#F5F5F7` | Light section backgrounds |
 
 ### Color Usage
 
-- Use black and charcoal as the dominant visual foundation.
+- Use white as the dominant background and black for text and footer.
 - Use red for primary CTA buttons, active states, and key emphasis.
-- Use purple sparingly for decorative accents, gradients, and secondary emphasis.
+- Use red for icons and soft red for decorative highlights. No purple.
 - Maintain readable contrast. Never use color alone to communicate meaning.
 - Avoid excessive neon, glow, gradients, or effects that make the site resemble a gaming interface.
 
 ### Typography and Layout
 
-- Prefer a clean sans-serif typeface such as Inter or Manrope.
+- Use Google Roboto variable font exclusively, normal and italic, weights 100–900.
 - Establish a clear heading hierarchy and comfortable body-text line length.
 - Use consistent spacing, alignment, border radii, and container widths.
 - Use high-quality automotive and workshop imagery with appropriate licensing.
@@ -225,4 +225,7 @@ Unless explicitly requested, do not implement:
 The expected result is a polished, responsive, static corporate website with Google Forms as the appointment inquiry destination.
 
 ## CSS framework policy
-Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the official red, black and purple design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
+Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the approved white, red and black design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
+
+## Owner-approved enterprise redesign
+Sticky white header, black utility bar, responsive disclosure mega menu with ten service categories, red CTA, single-image hero, expertise strip, service catalogue before about, corporate section, black four-column footer. Desktop navigation expands at 1200px; below that use a collapsible touch-friendly menu. Target 1320px maximum Bootstrap container, 44px touch targets, 48px buttons, 40–48px mobile and up to 96px desktop section spacing. CI skipped; native local VS Code verification preferred. No acceptance until actual checks.
