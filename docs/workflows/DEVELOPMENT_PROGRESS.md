@@ -52,3 +52,6 @@ P2-06 and P3-05 source implemented: corporate section on home/services, contact 
 
 ## SEO implementation — 2026-12-26
 P4-03 source implemented: centralized metadata for 19 routes, static route HTML metadata generation, navigation metadata, configurable HTTPS origin, canonical and OG URLs, robots and conditional sitemap generation. Preview defaults to noindex; production indexing requires explicit configuration and approval. Commits 8648b2b, ee6e5dd, bc924cb. Build plugin and generated files not verified yet. Next: dependency lockfile preparation, then formal QA. Accepted count remains 1/43.
+
+## Lockfile preparation — 2026-12-26
+Local Node 22.16.0/npm 10.9.2 available; npm ping failed EAI_AGAIN resolving registry.npmjs.org. Added feature-only GitHub Actions lockfile artifact workflow (55531d5), read-only permissions, no deployment. Push workflow query returned no runs yet. Lockfile not generated or committed. Cursor remains P0-02: retrieve genuine lockfile from runner or Codespaces, then consolidated QA. Accepted count unchanged 1/43.
