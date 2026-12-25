@@ -1,7 +1,5 @@
 name: Website quality
 on:
-  push:
-    branches: [feature/website]
   workflow_dispatch:
 permissions:
   contents: read
