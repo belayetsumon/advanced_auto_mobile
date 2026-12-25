@@ -102,7 +102,7 @@ Follow the framework and conventions already present in the repository. Do not r
 
 If starting from an empty project, a suitable stack is:
 
-- Next.js or React
+- React with Vite (no Next.js)
 - TypeScript
 - Tailwind CSS
 - Lucide icons
@@ -177,7 +177,7 @@ Aim for WCAG 2.2 AA:
 - Add relevant LocalBusiness structured data only when verified business details are available.
 - Optimize fonts and images.
 - Avoid layout shifts by reserving image dimensions.
-- Prefer static generation and CDN-friendly assets.
+- Use Vite static production output and CDN-friendly assets. Configure SPA route fallback on hosting, or pre-render public routes where needed for SEO.
 - Treat Lighthouse scores as targets, not guarantees.
 
 Suggested targets:
