@@ -4,7 +4,7 @@ Updated: 2026-12-26
 
 Master plan: [Development workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md)
 
-Active execution cursor: P4-05/P4-06 — responsive and accessibility source review.
+Active execution cursor: P4-07 — links, routes and interactions source review.
 
 | Phase | Status |
 |---|---|
@@ -67,3 +67,6 @@ Automatic CI triggers disabled; workflows retained for optional manual use. CI i
 
 ## P4-04 source optimization
 Reusable ResponsiveImage with srcSet/sizes, reserved aspect ratio, lazy gallery/client images, eager high-priority hero, async decoding and broken-image fallback. Integrated configurable image variants and narrow viewport safeguards. Commits 55d9943, c37acbd, 275d07e, 43cd6de, e4cd9c1. No new dependencies or remote font downloads. Actual image compression, bundle measurements and Lighthouse checks pending real assets and local preview. CI skipped per owner. Next P4-05/P4-06 source review; runtime acceptance remains pending.
+
+## P4-05/P4-06 source improvements
+Added Escape dismissal and focus return for mobile menu, route and anchor focus management, decorative icon hiding, improved navigation contrast and touch targets, narrow mobile layout adjustments. Commits 048d84d, 352001c, 596e3c9. Browser viewport, keyboard and WCAG checks remain pending; no acceptance claimed. CI skipped. Next P4-07 source review.
