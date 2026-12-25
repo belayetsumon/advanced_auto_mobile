@@ -89,3 +89,6 @@ P4-03 source implemented: centralized metadata for 19 routes, static route HTML 
 
 ## Lockfile preparation — 2026-12-26
 Local Node 22.16.0/npm 10.9.2 available; npm ping failed EAI_AGAIN resolving registry.npmjs.org. Added feature-only GitHub Actions lockfile artifact workflow (55531d5), read-only permissions, no deployment. Push workflow query returned no runs yet. Lockfile not generated or committed. Cursor remains P0-02: retrieve genuine lockfile from runner or Codespaces, then consolidated QA. Accepted count unchanged 1/43.
+
+## QA preparation
+Feature branch quality workflow committed (5383d80): Node 22, npm ci when lockfile exists (npm install fallback for preliminary checks only), lint, typecheck, build, dist artifact. Lockfile run 51832279023 in progress; repository lockfile absent at check. No QA results or acceptance yet. Next: inspect workflow results, fix failures, confirm reproducible npm ci and private preview.
