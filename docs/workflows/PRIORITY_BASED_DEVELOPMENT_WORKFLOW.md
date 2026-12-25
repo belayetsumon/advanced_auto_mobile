@@ -1,0 +1,77 @@
+# Priority-Based Development Workflow
+
+Updated: 2026-12-25
+
+Companion to [master workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md). AGENTS.md remains authoritative. Priority IDs are execution views of existing requirements, not duplicate requirements. React + Vite + TypeScript + Bootstrap 5.3; no Next.js or Tailwind. Dark purple proposed tokens require approval.
+
+## P0 — Foundation
+Master mapping: AAM-01–02
+
+- [ ] P0-01 — Review AGENTS.md and content
+- [ ] P0-02 — Initialize React Vite TypeScript
+- [ ] P0-03 — Install Bootstrap 5.3 and Lucide
+- [ ] P0-04 — Configure React Router
+- [ ] P0-05 — Configure Codespaces
+- [ ] P0-06 — Verify live preview port 3000
+
+## P1 — Core website
+Master mapping: AAM-03–07
+
+- [ ] P1-01 — Approved brand tokens and typography
+- [ ] P1-02 — Header logo navigation
+- [ ] P1-03 — Homepage hero and appointment CTA
+- [ ] P1-04 — Homepage sections
+- [ ] P1-05 — About Us
+- [ ] P1-06 — Services overview
+- [ ] P1-07 — Why Choose Us
+- [ ] P1-08 — Reusable footer
+
+## P2 — Business content
+Master mapping: AAM-07–09
+
+- [ ] P2-01 — Ten service categories
+- [ ] P2-02 — 25 service items
+- [ ] P2-03 — Service detail pages
+- [ ] P2-04 — Workshop gallery
+- [ ] P2-05 — Verified corporate clients
+- [ ] P2-06 — Corporate services section
+- [ ] P2-07 — FAQ
+- [ ] P2-08 — Verified photos and logos
+
+## P3 — Customer engagement
+Master mapping: AAM-09
+
+- [ ] P3-01 — Configurable Google Forms
+- [ ] P3-02 — Contact page
+- [ ] P3-03 — Verified phone and email links
+- [ ] P3-04 — Verified map location
+- [ ] P3-05 — Corporate inquiry CTA
+- [ ] P3-06 — Verify inquiry workflow
+
+## P4 — Quality and compliance
+Master mapping: AAM-10–12
+
+- [ ] P4-01 — Privacy Policy
+- [ ] P4-02 — Terms and Conditions
+- [ ] P4-03 — SEO metadata sitemap robots
+- [ ] P4-04 — Image and performance optimization
+- [ ] P4-05 — Responsive verification
+- [ ] P4-06 — Accessibility verification
+- [ ] P4-07 — Links routes interactions
+- [ ] P4-08 — Lint and type-check
+- [ ] P4-09 — Production build
+- [ ] P4-10 — Owner design review
+
+## P5 — Production release
+Master mapping: AAM-13–14
+
+- [ ] P5-01 — Prepare hosting
+- [ ] P5-02 — Domain and HTTPS
+- [ ] P5-03 — Deploy static dist output
+- [ ] P5-04 — Production smoke checks
+- [ ] P5-05 — Final acceptance
+
+## Execution rules
+One active cursor, starting P0-01. Complete each priority gate before the next; record evidence in DEVELOPMENT_PROGRESS.md. Apply accessibility, responsive design and content integrity throughout, not only P4. Use private Codespaces preview and owner feedback from P0 onward. Missing verified content, image permissions, phone, map pin, Google Forms URL or approvals must be recorded as blockers; placeholders may support development but not final acceptance. Corporate inquiries must use approved contact channels, not a custom backend. Do not invent facts. Final acceptance requires all applicable 43 tasks verified; no duplicate counting against master phases.
+
+Initial baseline: 0/43 implementation tasks accepted; documentation exists, implementation and preview pending.
