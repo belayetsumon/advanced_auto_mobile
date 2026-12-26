@@ -23,3 +23,67 @@ export const heroSlides = [
 {eyebrow:'Automotive service & maintenance',heading:'Professional care.',highlight:'Every journey.',description:'Explore our vehicle maintenance and mechanical repair services.',link:'/services/engine',image:'/images/hero-engine-1920.webp',srcSet:'/images/hero-engine-768.webp 768w, /images/hero-engine-1280.webp 1280w, /images/hero-engine-1920.webp 1920w'},
 {eyebrow:'Hybrid vehicle services',heading:'Modern technology.',highlight:'Smarter vehicle care.',description:'Discover our hybrid vehicle maintenance services.',link:'/services/hybrid',image:'/images/hero-hybrid-1920.webp',srcSet:'/images/hero-hybrid-768.webp 768w, /images/hero-hybrid-1280.webp 1280w, /images/hero-hybrid-1920.webp 1920w'}
 ];
+
+// Brochure-derived claims: publish only after owner confirms current accuracy.
+export const whyChooseUs = [
+  {
+    "id": "value",
+    "title": "Value-focused service",
+    "description": "Discuss service scope and pricing with the workshop.",
+    "approved": false
+  },
+  {
+    "id": "comfort",
+    "title": "Hassle-free service experience",
+    "description": "Discuss your vehicle requirements and appointment options.",
+    "approved": false
+  },
+  {
+    "id": "pricing",
+    "title": "Transparent service inquiries",
+    "description": "Confirm pricing and applicable charges before agreeing to work.",
+    "approved": false
+  },
+  {
+    "id": "technicians",
+    "title": "Technical expertise",
+    "description": "Explore diagnostic and mechanical service categories.",
+    "approved": false
+  },
+  {
+    "id": "payment",
+    "title": "Card payment facility",
+    "description": "Card payment availability requires confirmation.",
+    "approved": false
+  },
+  {
+    "id": "hours",
+    "title": "24-hour service",
+    "description": "Round-the-clock service availability requires confirmation.",
+    "approved": false
+  },
+  {
+    "id": "partner",
+    "title": "VROOME partnership",
+    "description": "Current partnership status requires confirmation.",
+    "approved": false
+  },
+  {
+    "id": "solution",
+    "title": "One-stop automotive solutions",
+    "description": "Explore our ten automotive service categories.",
+    "approved": false
+  },
+  {
+    "id": "cctv",
+    "title": "CCTV-protected working area",
+    "description": "Current CCTV coverage requires confirmation.",
+    "approved": false
+  },
+  {
+    "id": "security",
+    "title": "24-hour security protection",
+    "description": "Current security arrangements require confirmation.",
+    "approved": false
+  }
+];
