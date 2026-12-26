@@ -1,4 +1,4 @@
-export const business = { name: 'Advanced Automobile', tagline: 'A Computerized Car Diagnostic Centre & Trouble Solution Point', bookingUrl: '', corporateEmail: '', logoUrl: '', heroImageUrl: '', heroImageSrcSet: '', phone: '', email: '', mapUrl: '', address: 'Mohammadpur, Dhaka — full address pending verification' };
+export const business = { name: 'Advanced Automobile', tagline: 'A Computerized Car Diagnostic Centre & Trouble Solution Point', bookingUrl: '', corporateEmail: '', logoUrl: '', heroImageUrl: '/images/hero-diagnostics-1920.webp', heroImageSrcSet: '/images/hero-diagnostics-768.webp 768w, /images/hero-diagnostics-1280.webp 1280w, /images/hero-diagnostics-1920.webp 1920w', phone: '', email: '', mapUrl: '', address: 'Mohammadpur, Dhaka — full address pending verification' };
 export const services = [
 ['diagnostics','Computerized Diagnostics',['Complete computerized engine analysis','Diagnostic reports and engine tune-up','Engine scanning','ABS diagnostics','SRS diagnostics','Powertrain scanning','Sensor condition reporting']],
 ['engine','Engine Repair & Maintenance',['Valve and tappet adjustment','Common rail maintenance','Ignition timing adjustment','Engine overhauling','General mechanical work']],
@@ -13,13 +13,13 @@ export const services = [
 ].map(([slug,title,items])=>({slug:slug as string,title:title as string,items:items as string[]}));
 export const faqs = [{q:'How do I request an appointment?',a:'Use the appointment link when it becomes available. A request is not a confirmed booking.'},{q:'What services are listed?',a:'Explore our service catalogue for diagnostics, maintenance and repair categories.'},{q:'Can I request corporate vehicle services?',a:'Corporate inquiry contact details will be provided after verification.'}];
 
-export const galleryImages = ['Workshop','Diagnostic equipment','Vehicle servicing'].map(title=>({title,src:'',srcSet:'',alt:title}));
+export const galleryImages = [['Workshop','workshop'],['Diagnostic equipment','diagnostic-equipment'],['Vehicle servicing','vehicle-servicing']].map(([title,name])=>({title,src:`/images/${name}-1200.webp`,srcSet:[480,800,1200].map(w=>`/images/${name}-${w}.webp ${w}w`).join(', '),alt:`Illustrative stock photograph: ${title}`}));
 export const corporateClients: {name:string;logoUrl:string}[] = [];
 export const corporateTopics = ['Vehicle diagnostics','Scheduled maintenance inquiries','Mechanical repair inquiries'];
 
 // Add only licensed local stock assets; illustrative photography must not imply actual facilities.
 export const heroSlides = [
 {eyebrow:'Advanced automotive technology',heading:'Precision diagnostics.',highlight:'Confident driving.',description:'Computerized vehicle diagnostics and automotive service solutions.',link:'/services/diagnostics',image:business.heroImageUrl,srcSet:business.heroImageSrcSet},
-{eyebrow:'Automotive service & maintenance',heading:'Professional care.',highlight:'Every journey.',description:'Explore our vehicle maintenance and mechanical repair services.',link:'/services/engine',image:'',srcSet:''},
-{eyebrow:'Hybrid vehicle services',heading:'Modern technology.',highlight:'Smarter vehicle care.',description:'Discover our hybrid vehicle maintenance services.',link:'/services/hybrid',image:'',srcSet:''}
+{eyebrow:'Automotive service & maintenance',heading:'Professional care.',highlight:'Every journey.',description:'Explore our vehicle maintenance and mechanical repair services.',link:'/services/engine',image:'/images/hero-engine-1920.webp',srcSet:'/images/hero-engine-768.webp 768w, /images/hero-engine-1280.webp 1280w, /images/hero-engine-1920.webp 1920w'},
+{eyebrow:'Hybrid vehicle services',heading:'Modern technology.',highlight:'Smarter vehicle care.',description:'Discover our hybrid vehicle maintenance services.',link:'/services/hybrid',image:'/images/hero-hybrid-1920.webp',srcSet:'/images/hero-hybrid-768.webp 768w, /images/hero-hybrid-1280.webp 1280w, /images/hero-hybrid-1920.webp 1920w'}
 ];
