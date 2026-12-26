@@ -112,11 +112,18 @@ export const clientCandidates = [
     "plannedLogo": "/images/clients/popi.webp"
   },
   {
-    "name": "Popular",
-    "identification": "readable",
+    "name": "Popular Pharmaceuticals Ltd.",
+    "identification": "owner confirmed",
     "approved": true,
     "logoUrl": "",
-    "plannedLogo": "/images/clients/popular.webp"
+    "plannedLogo": "/images/clients/popular-pharma.webp"
+  },
+  {
+    "name": "Popular Diagnostic Centre Ltd.",
+    "identification": "owner confirmed",
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/popular-diagnostic.webp"
   },
   {
     "name": "Jayson Pharmaceuticals Ltd.",
