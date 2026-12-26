@@ -19,14 +19,17 @@ ASSETS = {
     'vehicle-servicing': (480, 800, 1200),
 }
 
+BREADCRUMBS = ('about', 'services', 'gallery', 'why-us', 'contact', 'default')
+
 def main():
     missing = [name for name in ASSETS if not (SOURCE / f'{name}.jpg').is_file()]
+    missing += [f'breadcrumb-{name}' for name in BREADCRUMBS if not (SOURCE / f'breadcrumb-{name}.jpg').is_file()]
     if missing:
         raise SystemExit('Missing reviewed originals: ' + ', '.join(missing))
     DEST.mkdir(parents=True, exist_ok=True)
     for name, widths in ASSETS.items():
         with Image.open(SOURCE / f'{name}.jpg') as original:
-            image = ImageOps.grayscale(ImageOps.exif_transpose(original)).convert('RGB')
+            image = ImageOps.exif_transpose(original).convert('RGB')
             if image.width < max(widths):
                 raise SystemExit(f'{name}: original must be at least {max(widths)}px wide')
             for width in widths:
@@ -34,6 +37,17 @@ def main():
                 output = DEST / f'{name}-{width}.webp'
                 image.resize((width, height), Image.Resampling.LANCZOS).save(output, 'WEBP', quality=82, method=6)
                 print(f'{output.relative_to(ROOT)}: {output.stat().st_size:,} bytes')
+
+    banners = DEST / 'breadcrumbs'
+    banners.mkdir(parents=True, exist_ok=True)
+    for name in BREADCRUMBS:
+        with Image.open(SOURCE / f'breadcrumb-{name}.jpg') as original:
+            image = ImageOps.exif_transpose(original).convert('RGB')
+            if image.width < 1920 or image.height < 640:
+                raise SystemExit(f'breadcrumb-{name}: original must be at least 1920x640')
+            output = banners / f'breadcrumb-{name}.webp'
+            ImageOps.fit(image, (1920, 640), Image.Resampling.LANCZOS).save(output, 'WEBP', quality=80, method=6)
+            print(f'{output.relative_to(ROOT)}: {output.stat().st_size:,} bytes')
 
 if __name__ == '__main__':
     main()
