@@ -2,7 +2,7 @@
 
 Updated: 2026-12-26
 
-Companion to [master workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md). AGENTS.md remains authoritative. Priority IDs are execution views of existing requirements, not duplicate requirements. React + Vite + TypeScript + Bootstrap 5.3; no Next.js or Tailwind. Dark purple proposed tokens require approval.
+Companion to [master workflow](ADVANCED_AUTOMOBILE_WEBSITE_MASTER_DEVELOPMENT_WORKFLOW.md). AGENTS.md remains authoritative. Priority IDs are execution views of existing requirements, not duplicate requirements. React + Vite + TypeScript + Bootstrap 5.3; no Next.js or Tailwind. Approved palette: white, red and black; purple is retired.
 
 ## P0 — Foundation
 Master mapping: AAM-01–02
