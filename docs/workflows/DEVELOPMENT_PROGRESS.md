@@ -39,7 +39,7 @@ Record each phase's evidence, commands, results, blockers and next action. Mark 
 Owner selected pure React with Vite instead of Next.js. Retain TypeScript, Bootstrap 5.3 and Lucide; use React Router and static dist/ deployment. AAM-02 must configure Codespaces port 3000 and hosting deep-link fallback. No implementation or verification yet.
 
 ## CSS framework policy
-Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the official red, black and purple design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
+Use Bootstrap 5.3 as the sole CSS framework, with custom CSS variables and scoped styles for the approved white, red and black design system. Use Bootstrap grid, responsive utilities and components where appropriate. React owns interactive component state; avoid conflicting DOM manipulation. Do not install Tailwind CSS or another CSS framework. Verify accessibility, responsive behavior and brand styling.
 
 ## AAM-02 implementation evidence — 2026-12-26
 Scaffold committed: package.json, TypeScript/Vite/ESLint config, React entry, official CSS tokens, Bootstrap/Lucide/Router declarations, devcontainer port 3000. README updated. Node 22 Codespaces selected. No dependency installation or lockfile generation verified; no lint, typecheck, build or live preview yet. P0-02 remains active until runtime evidence. Next: generate lockfile and validate in Codespaces or CI. Demo content authorized; production approval still required.
@@ -85,3 +85,6 @@ Full-width near-viewport-height hero replaces single-image split layout. Three s
 
 ## Carousel accessibility follow-up — 2026-12-26
 Source improvement: persistent live status announces slide changes; cancelled touch gestures clear swipe state. Browser verification pending. Current environment npm ping failed EAI_AGAIN and images.pexels.com DNS lookup returned no address. No CI or deployment. Acceptance remains 1/43. Local dependency installation and licensed photographs remain required.
+
+## Documentation alignment — 2026-12-26
+Corrected obsolete palette references in priority workflow (a4c63c13) and progress record to match AGENTS.md. No application source or runtime acceptance changes; accepted count remains 1/43. Lockfile integration, licensed assets and local QA remain outstanding. No CI or deployment initiated.
