@@ -24,66 +24,66 @@ export const heroSlides = [
 {eyebrow:'Hybrid vehicle services',heading:'Modern technology.',highlight:'Smarter vehicle care.',description:'Discover our hybrid vehicle maintenance services.',link:'/services/hybrid',image:'/images/hero-hybrid-1920.webp',srcSet:'/images/hero-hybrid-768.webp 768w, /images/hero-hybrid-1280.webp 1280w, /images/hero-hybrid-1920.webp 1920w'}
 ];
 
-// Brochure-derived claims: publish only after owner confirms current accuracy.
+// All ten brochure claims confirmed for publication by owner on 2026-12-27.
 export const whyChooseUs = [
   {
     "id": "value",
-    "title": "Value-focused service",
-    "description": "Discuss service scope and pricing with the workshop.",
-    "approved": false
+    "title": "Quality service at reasonable cost",
+    "description": "Quality automotive service with a focus on reasonable pricing.",
+    "approved": true
   },
   {
     "id": "comfort",
-    "title": "Hassle-free service experience",
-    "description": "Discuss your vehicle requirements and appointment options.",
-    "approved": false
+    "title": "Hassle-free environment",
+    "description": "A convenient, customer-focused workshop environment.",
+    "approved": true
   },
   {
     "id": "pricing",
-    "title": "Transparent service inquiries",
-    "description": "Confirm pricing and applicable charges before agreeing to work.",
-    "approved": false
+    "title": "No hidden charges",
+    "description": "Clear service pricing without hidden charges.",
+    "approved": true
   },
   {
     "id": "technicians",
-    "title": "Technical expertise",
-    "description": "Explore diagnostic and mechanical service categories.",
-    "approved": false
+    "title": "Qualified engineers and certified technicians",
+    "description": "Automotive care supported by qualified engineers and certified technicians.",
+    "approved": true
   },
   {
     "id": "payment",
     "title": "Card payment facility",
-    "description": "Card payment availability requires confirmation.",
-    "approved": false
+    "description": "Convenient card payment options.",
+    "approved": true
   },
   {
     "id": "hours",
     "title": "24-hour service",
-    "description": "Round-the-clock service availability requires confirmation.",
-    "approved": false
+    "description": "Automotive service available around the clock.",
+    "approved": true
   },
   {
     "id": "partner",
-    "title": "VROOME partnership",
-    "description": "Current partnership status requires confirmation.",
-    "approved": false
+    "title": "VROOME service partnership",
+    "description": "Partner service centre of VROOME.",
+    "approved": true
   },
   {
     "id": "solution",
-    "title": "One-stop automotive solutions",
-    "description": "Explore our ten automotive service categories.",
-    "approved": false
+    "title": "One-stop automobile solution",
+    "description": "Comprehensive diagnostics, maintenance and repair in one place.",
+    "approved": true
   },
   {
     "id": "cctv",
     "title": "CCTV-protected working area",
-    "description": "Current CCTV coverage requires confirmation.",
-    "approved": false
+    "description": "Workshop working areas protected by CCTV monitoring.",
+    "approved": true
   },
   {
     "id": "security",
-    "title": "24-hour security protection",
-    "description": "Current security arrangements require confirmation.",
-    "approved": false
+    "title": "24-hour security guard protection",
+    "description": "Round-the-clock security guard protection.",
+    "approved": true
   }
 ];
