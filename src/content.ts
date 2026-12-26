@@ -1,13 +1,13 @@
 export const business = { name: 'Advanced Automobile', tagline: 'A Computerized Car Diagnostic Centre & Trouble Solution Point', bookingUrl: '', corporateEmail: '', logoUrl: '', heroImageUrl: '/images/hero-diagnostics-1920.webp', heroImageSrcSet: '/images/hero-diagnostics-768.webp 768w, /images/hero-diagnostics-1280.webp 1280w, /images/hero-diagnostics-1920.webp 1920w', phone: '', email: '', mapUrl: '', address: 'Mohammadpur, Dhaka — full address pending verification' };
 export const services = [
 ['diagnostics','Computerized Diagnostics',['Complete computerized engine analysis','Diagnostic reports and engine tune-up','Engine scanning','ABS diagnostics','SRS diagnostics','Powertrain scanning','Sensor condition reporting']],
-['engine','Engine Repair & Maintenance',['Valve and tappet adjustment','Common rail maintenance','Ignition timing adjustment','Engine overhauling','General mechanical work']],
+['engine','Engine Repair & Maintenance',['Valve and tappet adjustment','Common rail vehicle maintenance','Ignition timing adjustment','Engine overhauling','General mechanical work']],
 ['hybrid','Hybrid Vehicle Services',['Hybrid car maintenance']],
-['transmission','Transmission Services',['CVT and ECVT diagnostics','ATF diagnostics','Transmission work']],
-['brakes','Brake & Suspension',['Brake service','Suspension work','Headlight beam adjustment']],
-['ac','Air Conditioning',['AC work']],
-['body','Denting & Painting',['Denting and painting for cars, jeeps, pickups and delivery vans']],
-['fuel','CNG & LPG Services',['CNG and LPG conversion and related work']],
+['transmission','Transmission Services',['CVT and ECVT diagnostics','ATF system diagnostics','Transmission work']],
+['brakes','Brake & Suspension',['Brake system service','Suspension work','Headlight beam adjustment']],
+['ac','Air Conditioning',['Air conditioning work']],
+['body','Denting & Painting',['Denting and painting (car, jeep, pickup, delivery van)']],
+['fuel','CNG & LPG Services',['CNG and LPG conversion and related services']],
 ['servicing','Car Wash & Servicing',['Vehicle servicing','Car wash']],
 ['inspection','Pre-Purchase Inspection',['Pre-purchase inspection']]
 ].map(([slug,title,items])=>({slug:slug as string,title:title as string,items:items as string[]}));
