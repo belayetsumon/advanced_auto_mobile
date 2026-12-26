@@ -88,48 +88,55 @@ export const whyChooseUs = [
   }
 ];
 
-// Brochure client candidates; publish only after relationship and name approval.
+// Owner requested publication of selected client names; official logo assets pending.
 export const clientCandidates = [
   {
     "name": "Bangladesh Investment Development Authority (BIDA)",
     "identification": "readable",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/bida.webp"
   },
   {
     "name": "SAKA",
     "identification": "readable",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/saka.webp"
   },
   {
     "name": "POPI",
     "identification": "readable",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/popi.webp"
   },
   {
     "name": "Popular",
     "identification": "readable",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/popular.webp"
   },
   {
     "name": "Jayson Pharmaceuticals Ltd.",
     "identification": "tentative",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/jayson.webp"
   },
   {
     "name": "Silva Pharmaceuticals Limited",
     "identification": "tentative",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/silva.webp"
   },
   {
     "name": "Bangladesh Red Crescent Society",
     "identification": "tentative",
-    "approved": false,
-    "logoUrl": ""
+    "approved": true,
+    "logoUrl": "",
+    "plannedLogo": "/images/clients/bdrcs.webp"
   }
 ];
