@@ -87,3 +87,49 @@ export const whyChooseUs = [
     "approved": true
   }
 ];
+
+// Brochure client candidates; publish only after relationship and name approval.
+export const clientCandidates = [
+  {
+    "name": "Bangladesh Investment Development Authority (BIDA)",
+    "identification": "readable",
+    "approved": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "SAKA",
+    "identification": "readable",
+    "approved": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "POPI",
+    "identification": "readable",
+    "approved": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Popular",
+    "identification": "readable",
+    "approved": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Jayson Pharmaceuticals Ltd.",
+    "identification": "tentative",
+    "approved": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Silva Pharmaceuticals Limited",
+    "identification": "tentative",
+    "approved": false,
+    "logoUrl": ""
+  },
+  {
+    "name": "Bangladesh Red Crescent Society",
+    "identification": "tentative",
+    "approved": false,
+    "logoUrl": ""
+  }
+];
