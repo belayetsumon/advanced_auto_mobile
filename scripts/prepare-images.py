@@ -26,7 +26,7 @@ def main():
     DEST.mkdir(parents=True, exist_ok=True)
     for name, widths in ASSETS.items():
         with Image.open(SOURCE / f'{name}.jpg') as original:
-            image = ImageOps.exif_transpose(original).convert('RGB')
+            image = ImageOps.grayscale(ImageOps.exif_transpose(original)).convert('RGB')
             if image.width < max(widths):
                 raise SystemExit(f'{name}: original must be at least {max(widths)}px wide')
             for width in widths:
