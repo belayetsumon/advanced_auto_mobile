@@ -14,3 +14,6 @@ Seven selected names enabled at owner request on 2026-12-27. Exact identities of
 - Bangladesh Red Crescent Society: public/images/clients/bdrcs.webp
 
 Remaining approximately 16 brochure logos need a clearer source photograph. Do not invent names or logos.
+
+## Owner clarification
+Popular means both Popular Pharmaceuticals Ltd. and Popular Diagnostic Centre Ltd. Owner confirms logo usage permission. Eight names now enabled. Assets pending retrieval: `popular-pharma.webp` and `popular-diagnostic.webp` replace the previous generic Popular filename. SAKA exact identity remains pending.
