@@ -88,3 +88,6 @@ Source improvement: persistent live status announces slide changes; cancelled to
 
 ## Documentation alignment — 2026-12-26
 Corrected obsolete palette references in priority workflow (a4c63c13) and progress record to match AGENTS.md. No application source or runtime acceptance changes; accepted count remains 1/43. Lockfile integration, licensed assets and local QA remain outstanding. No CI or deployment initiated.
+
+## Recovery check — 2026-12-30
+AGENTS.md, master workflow and progress reviewed. package-lock.json still absent on feature/website (404). Existing successful artifact 17866272015 downloaded again; ZIP contains package-lock.json (116580 bytes). npm ping --fetch-retries=0 --fetch-timeout=5000 failed EAI_AGAIN resolving registry.npmjs.org. Artifact is available locally but not yet committed; connector cannot directly transfer ZIP member to repository. No new CI, acceptance, merge or deployment. Next: integrate genuine lockfile, continue source preparation and verify locally when dependencies are available. Acceptance unchanged (1/43).
